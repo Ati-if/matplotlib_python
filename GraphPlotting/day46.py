@@ -130,7 +130,7 @@ import numpy as np
 
 s = np.array([2, 3, 4])
 
-custom_colors = ["#ff6b6b", "#4ecdc4", "#ffe66d"]
+custom_colors = ["#860505", "#085a55", "#534605"]
 
 plt.pie(s, labels=["A", "B", "C"], colors=custom_colors)
 plt.show()
