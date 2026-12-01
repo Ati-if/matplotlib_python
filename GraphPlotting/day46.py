@@ -64,3 +64,26 @@ pylab.subplot(1 , 2 , 1)
 pylab.plot(y , x , 'y--')
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt 
+
+plt.bar(x , y , label = 'Bar1' , color = 'Red')
+plt.bar(x2 , y2 , label = 'Bar2' , color = 'Black')
+plt.xlabel('Bar Height')
+plt.ylabel('Bar Number')
+plt.title('Bar Graph')
+
+plt.legend()
+plt.show()
