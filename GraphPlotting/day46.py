@@ -135,3 +135,30 @@ custom_colors = ["#860505", "#085a55", "#534605"]
 plt.pie(s, labels=["A", "B", "C"], colors=custom_colors)
 plt.show()
 print(s)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pylab.subplot(2 , 2 , 2)
+pylab.plot(x , y , 'g--')
+
+pylab.subplot(2 , 2 , 1)
+pylab.plot(y , x  , 'r+-')
+
+pylab.show()
