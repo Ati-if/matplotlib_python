@@ -35,3 +35,26 @@ pylab.plot(x, y, label='Line 1')
 pylab.plot(x2, y2, label='Line 2')
 pylab.legend()
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pylab.subplot(2 , 2 , 4)
+pylab.plot(x , y , 'g+-')
+
+pylab.subplot(1 , 2 , 1)
+pylab.plot(y , x , 'b--')
+
+pylab.show()
