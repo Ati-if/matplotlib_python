@@ -192,3 +192,25 @@ s = np.array([2 , 3 , 4])
 plt.pie(s , labels = ['A' , 'B' , 'C'])
 plt.show()
 print(s)
+
+
+
+
+
+
+
+
+
+
+
+
+
+from matplotlib import pylab 
+
+pylab.subplot(2 , 2 , 1)
+pylab.plot(x , y , 'g+-')
+
+pylab.subplot(2 , 2 , 4)
+pylab.plot(y , x , 'y--')
+
+pylab.show()
