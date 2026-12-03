@@ -60,3 +60,48 @@ pylab.subplot(2 , 2 , 3)
 pylab.plot(y , x , 'r+-')
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt 
+
+plt.subplot(2 , 2 , 1)
+plt.plot(x , y , 'g+-')
+
+plt.subplot(2 , 2 , 4)
+plt.plot(y , x , 'y--')
+
+plt.show()
+
+
+
+
+
+
+
+
+
+
+
+plt.subplot(2 , 2 , 2)
+plt.plot(x , y , 'g+-')
+
+plt.subplot(2 , 2 , 4)
+plt.plot(y , x , 'y--')
+
+plt.subplot(2 , 2 , 1)
+plt.plot(x , y , 'b--')
+
+plt.subplot(2 , 2 , 3)
+plt.plot(y , x , 'r+-')
+
+plt.show()
