@@ -149,3 +149,30 @@ plt.ylabel('Values')
 plt.title('Bar Graph')
 plt.legend()
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+from matplotlib import pylab 
+
+pylab.plot(x, y, label='Line 1')
+pylab.plot(x2, y2, label='Line 2')
+pylab.legend()
+pylab.show()
+
