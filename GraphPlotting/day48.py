@@ -176,3 +176,19 @@ pylab.plot(x2, y2, label='Line 2')
 pylab.legend()
 pylab.show()
 
+
+
+
+
+
+
+
+
+
+
+
+import numpy as np
+s = np.array([2 , 3 , 4])
+plt.pie(s , labels = ['A' , 'B' , 'C'])
+plt.show()
+print(s)
