@@ -232,3 +232,27 @@ pylab.subplot(2 , 2 , 4)
 pylab.plot(y , x , 'y--')
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fig = pylab.figure()
+
+axis1 = fig.add_axes([0.1 , 0.1 , 0.8 , 0.8])
+axis2 = fig.add_axes([0.2 , 0.5 , 0.4 , 0.3])
+
+axis1.plot(x , y , 'g+-')
+axis2.plot(y , x , 'y--')
+
+pylab.show()
