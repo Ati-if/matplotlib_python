@@ -81,3 +81,22 @@ plt.subplot(2, 2, 4)
 plt.plot(y, x, 'y--')
 
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+plt.bar(x , y , color = 'g' , width = 0.5)
+plt.bar(x2 , y2 , color = 'r' , width = 0.5)
+
+plt.xlabel('Bar Number')
+plt.ylabel('Values')
+plt.title('Bar Plot')
+plt.show()
