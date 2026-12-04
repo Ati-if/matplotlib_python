@@ -100,3 +100,21 @@ plt.xlabel('Bar Number')
 plt.ylabel('Values')
 plt.title('Bar Plot')
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+import numpy as np 
+
+s = np.array([2 , 3 , 4])
+plt.pie(s , labels = ['A' , 'B' , 'C'] , startangle = 90 , shadow = True , explode = (0.1 , 0.1 , 0) , autopct = '%1.1f%%')
+
+plt.title('Pie Chart')
+plt.show()
