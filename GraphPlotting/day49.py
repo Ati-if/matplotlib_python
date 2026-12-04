@@ -1,0 +1,1 @@
+print("The monster isn't hiding anymore .")
