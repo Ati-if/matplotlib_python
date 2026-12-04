@@ -118,3 +118,27 @@ plt.pie(s , labels = ['A' , 'B' , 'C'] , startangle = 90 , shadow = True , explo
 
 plt.title('Pie Chart')
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+from matplotlib import pyplot as plt 
+
+fig = pylab.figure(figsize = (5 , 5))
+ax = fig.add_axes([0.1 , 0.1 , 0.8 , 0.8])
+ax.bar(x , y , color = 'g' , width = 0.5)
+ax.plot(x , y , color = 'r' , linewidth = 2 , marker = 'o' , markersize = 10)
+ax.set_xlabel('Bar Number')
+ax.set_ylabel('Values') 
+ax.set_title('Bar and Line Plot')
+
+plt.show()
