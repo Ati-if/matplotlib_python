@@ -1,0 +1,1 @@
+print("When monster smile don't mistake it for anger, anger fades this is something colder.")
