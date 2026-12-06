@@ -110,3 +110,26 @@ plt.xlabel('Value')
 plt.ylabel('Frequency')
 plt.title('Histogram')
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+plt.stackplot(x, y, y2, labels=['Stack 1', 'Stack 2'], colors=['#ff9999','#66b3ff'])
+plt.xlabel('X-axis')
+plt.ylabel('Y-axis')
+plt.title('Stack Plot')
+plt.legend(loc='upper left')
+plt.show()
