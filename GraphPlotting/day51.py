@@ -28,6 +28,7 @@ y2 = [5 , 7 , 9]
 
 
 import matplotlib.pyplot as plt 
+import numpy as np
 
 plt.plot(x, y, label='Line 1')
 plt.plot(x2, y2, label='Line 2')
@@ -132,4 +133,32 @@ plt.xlabel('X-axis')
 plt.ylabel('Y-axis')
 plt.title('Stack Plot')
 plt.legend(loc='upper left')
+plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+n = np.array([0, 1, 2, 3, 4, 5])
+X, Y = np.meshgrid(n, n)
+
+fig , axes = plt.subplots(1 , 4  , figsize = (10 , 5))
+axes[0].plot(X , Y , marker = 'o')
+axes[0].set_title('scatter plot')
+axes[1].plot(X , Y ** 2 , marker = 'o')
+axes[1].set_title('scatter plot')
+axes[2].plot(X , Y ** 3 , marker = 'o')
+axes[2].set_title('scatter plot')
+axes[3].plot(X , Y ** 4 , marker = 'o')
+axes[3].set_title('scatter plot')
+fig.tight_layout()
 plt.show()
