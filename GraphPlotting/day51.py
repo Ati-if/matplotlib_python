@@ -16,3 +16,23 @@ y = [4 , 8 , 10]
 
 x2 = [1 , 3 , 5]
 y2 = [5 , 7 , 9]
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt 
+
+plt.plot(x, y, label='Line 1')
+plt.plot(x2, y2, label='Line 2')
+plt.xlabel('X-axis')
+plt.ylabel('Y-axis')
+plt.title('Simple Plot')
+plt.legend()
+plt.show()
