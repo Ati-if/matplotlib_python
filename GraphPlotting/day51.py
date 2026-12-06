@@ -74,3 +74,19 @@ plt.ylabel('Y-axis')
 plt.title('Scatter Plot')
 plt.legend()    
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+plt.pie(y, labels=x, autopct='%1.1f%%', startangle=90)
+plt.title('Pie Chart')
+plt.show()
