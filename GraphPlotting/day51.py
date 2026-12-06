@@ -56,3 +56,21 @@ plt.ylabel('Y-axis')
 plt.title('Bar Plot')
 plt.legend()
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+plt.scatter(x, y, label='Scatter 1', color='g', s=100)
+plt.scatter(x2, y2, label='Scatter 2', color='m', s=100)
+plt.xlabel('X-axis')    
+plt.ylabel('Y-axis')
+plt.title('Scatter Plot')
+plt.legend()    
+plt.show()
