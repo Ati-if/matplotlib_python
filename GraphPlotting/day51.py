@@ -90,3 +90,23 @@ plt.show()
 plt.pie(y, labels=x, autopct='%1.1f%%', startangle=90)
 plt.title('Pie Chart')
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+plt.hist(y, bins=5, color='c', edgecolor='black')
+plt.xlabel('Value') 
+plt.ylabel('Frequency')
+plt.title('Histogram')
+plt.show()
