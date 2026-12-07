@@ -249,3 +249,30 @@ plt.pie(y, labels=x, autopct='%1.1f%%', startangle=90)
 plt.title('Pie Chart')
 plt.show()
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt 
+import numpy as np
+
+plt.plot(x, y, label='Line 1')
+plt.plot(x2, y2, label='Line 2')
+plt.xlabel('X-axis')
+plt.ylabel('Y-axis')
+plt.title('Simple Plot')
+plt.legend()
+
+plt.show()
