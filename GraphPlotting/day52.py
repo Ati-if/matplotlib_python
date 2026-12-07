@@ -322,3 +322,29 @@ plt.ylabel('Y-axis')
 plt.title('Scatter Plot')
 plt.legend()    
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt 
+
+plt.subplot(2, 2, 1)
+plt.plot(x, y, 'g+-')
+
+plt.subplot(2, 2, 4)
+plt.plot(y, x, 'y--')
+
+plt.show()
