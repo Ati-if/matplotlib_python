@@ -228,3 +228,24 @@ plt.xlabel('Value')
 plt.ylabel('Frequency')
 plt.title('Histogram')
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+plt.pie(y, labels=x, autopct='%1.1f%%', startangle=90)
+plt.title('Pie Chart')
+plt.show()
+
