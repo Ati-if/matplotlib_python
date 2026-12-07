@@ -202,3 +202,29 @@ plt.title('Stack Plot')
 plt.legend(loc='upper left')
 
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+plt.hist(y, bins=5, color='c', edgecolor='black')
+plt.xlabel('Value') 
+plt.ylabel('Frequency')
+plt.title('Histogram')
+plt.show()
