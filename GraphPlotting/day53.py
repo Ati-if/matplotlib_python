@@ -56,3 +56,23 @@ pylab.plot(y , x , 'g+-')
 pylab.subplot(2 , 2 , 3)
 pylab.plot(x , y , 'y--')
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt 
+
+plt.bar(x , y , label = 'Bar1' , color = 'r' , width = 0.5)
+plt.bar(x2 , y2 , label = 'Bar2' , color = 'b' , width = 0.5)
+plt.xlabel('X-axis')
+plt.ylabel('Y-axis')
+plt.title('Bar Graph')
+
+plt.show()
