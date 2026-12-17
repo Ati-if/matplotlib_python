@@ -1,0 +1,1 @@
+print("Respect isn't something I beg for now , It's something you eitheir give or you lose access to me.")
