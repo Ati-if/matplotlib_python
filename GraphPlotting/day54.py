@@ -76,3 +76,13 @@ plt.ylabel('Bar Height')
 plt.title('Chart')
 plt.legend()
 plt.show()
+
+
+
+
+
+
+
+
+
+
