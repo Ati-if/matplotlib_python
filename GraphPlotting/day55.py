@@ -1,0 +1,1 @@
+print("I don't chase people anymore , I don't  explain myself if you walk away , keep walking. ")
