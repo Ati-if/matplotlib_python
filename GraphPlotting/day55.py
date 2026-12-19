@@ -94,3 +94,26 @@ import numpy as np
 s = np.array([2 , 4 , 6])
 plt.pie(s , labels = ['A' , 'B' , 'C'])
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+s = np.array([2, 3, 4])
+cmap = plt.get_cmap("Set2")
+colors = cmap(np.linspace(0.1, 0.8, len(s)))
+
+plt.pie(s, labels=["A", "B", "C"], colors=colors)
+plt.show()
+print(s)
