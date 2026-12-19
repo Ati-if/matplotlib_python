@@ -117,3 +117,27 @@ colors = cmap(np.linspace(0.1, 0.8, len(s)))
 plt.pie(s, labels=["A", "B", "C"], colors=colors)
 plt.show()
 print(s)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+s = np.array([2, 3, 4])
+custom_colors = ["#ff6b6b", "#4ecdc4", "#ffe66d"]
+
+plt.pie(s, labels=["A", "B", "C"], colors=custom_colors)
+plt.show()
+print(s)
