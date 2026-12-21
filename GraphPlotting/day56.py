@@ -36,3 +36,25 @@ pylab.subplot(2 , 2 , 4)
 pylab.plot(y , x , 'y--')
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+pylab.subplot(1 , 2 , 2)
+pylab.plot(x , y , 'r--')
+
+pylab.subplot(2 , 2 , 1)
+pylab.plot(y , x , 'g--')
+
+pylab.subplot(2 , 2 , 4)
+pylab.plot(x , y , 'y+-')
+
+
+pylab.show()
