@@ -58,3 +58,25 @@ pylab.plot(x , y , 'y+-')
 
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt 
+plt.bar(x , y , label = 'Bar1' , color = 'red' , width = 0.5)
+plt.bar(x2 , y2 , label = 'Bar2' , color = 'blue' , width = 0.5)
+plt.xlabel('Bar Number')
+plt.ylabel('Bar Height')
+plt.title('Bar Chart')
+
+plt.show()
