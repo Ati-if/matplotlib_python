@@ -80,3 +80,27 @@ plt.ylabel('Bar Height')
 plt.title('Bar Chart')
 
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+from matplotlib import pylab 
+
+pylab.subplot(1 , 2 , 1)
+pylab.plot(x , y , 'r+-')
+
+pylab.subplot(2 , 1 , 2)
+pylab.plot(y , x , 'y--')
+
+pylab.show()
