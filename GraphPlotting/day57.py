@@ -238,3 +238,26 @@ axis2.plot(y , x , 'r')
 
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fig = pylab.figure() #new graphic object
+fig.add_subplot()
+
+plt.plot(x , y , 'b')
+plt.xlabel('X-Label')
+plt.ylabel('Y-Label')
+plt.title('Title')
+
+pylab.show()
