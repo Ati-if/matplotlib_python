@@ -261,3 +261,22 @@ plt.ylabel('Y-Label')
 plt.title('Title')
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fig = pylab.figure(figsize = (16 , 9) , dpi = 200) #new graphic object
+fig.add_subplot()
+
+plt.plot(x , y , 'b')
+pylab.show()
