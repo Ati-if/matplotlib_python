@@ -16,3 +16,23 @@ y = [3 , 5 , 7]
 
 x2 = [9 , 6 , 5]
 y2 = [1 , 8 , 10]
+
+
+
+
+
+
+
+
+
+
+
+from matplotlib import pylab
+
+pylab.subplot(2 , 2 , 1)
+pylab.plot(x , y , 'r--')
+
+pylab.subplot(2 , 2 , 3)
+pylab.plot(y , x , 'g+-')
+
+pylab.show()
