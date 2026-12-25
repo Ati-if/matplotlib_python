@@ -1,0 +1,1 @@
+print("Hum bhi apny shehzady hain , Hamain khawab waab nahi aty hain.")
