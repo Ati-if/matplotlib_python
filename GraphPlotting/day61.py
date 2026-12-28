@@ -60,3 +60,23 @@ pylab.subplot(2 , 2 , 4)
 pylab.plot(y , x , 'y--')
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt
+
+fig , axes = plt.subplots(nrows = 3 , ncols = 4) #submap is of 3 rows and 4 columns
+for ax in axes.flat:
+    ax.plot(x , y , 'b')
+
+plt.show()
