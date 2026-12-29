@@ -40,3 +40,21 @@ pylab.plot(x , y , 'b+-')
 
 pylab.legend()
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+pylab.subplot(1 , 2 , 2)
+pylab.plot(x , y , 'g--')
+
+pylab.subplot(2 , 2 , 2)
+pylab.plot(y , x , 'r--')
+
+pylab.show()
