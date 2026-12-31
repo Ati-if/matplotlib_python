@@ -36,3 +36,30 @@ pylab.subplot(2 , 2 , 2)
 pylab.plot(y , x , 'g--')
 
 pylab.show()
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.array(x)
+
+fig , axes = plt.subplots()
+
+axes.set_xlabel('X-label')
+axes.set_ylabel('Y-label')
+axes.set_title('Title')
+
+axes.plot(x , x ** 2 , label = 'X-Squared')
+axes.plot(x , x ** 3 , label = 'X-Cubed')
+
+axes.legend()
+plt.show()
