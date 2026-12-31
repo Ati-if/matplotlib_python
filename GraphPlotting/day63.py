@@ -1,0 +1,1 @@
+print("Sick of all the pressure , Sick of all the lies , People only care when they need something from you.")
