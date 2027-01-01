@@ -162,3 +162,19 @@ plt.show()
 fig , axes = plt.subplots(1 , 4  , figsize = (10 , 5))
 ax = fig.add_axes([0.1 , 0.1 , 0.8 , 0.8] , polar = True)
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+fig = plt.figure()
+ax = fig.add_axes([0.1 , 0.1 , 0.8 , 0.8] , polar = True)
+t = np.linspace(0 , 2 * np.pi , 100)
+ax.plot(t , t * 5 , color = 'blue' , lw = 3)
+plt.show()
