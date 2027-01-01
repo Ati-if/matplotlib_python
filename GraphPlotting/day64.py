@@ -34,3 +34,31 @@ plt.ylabel('Y-label')
 plt.title('Bar Graph')
 
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+# Ensure x is a NumPy array (if not already defined as one)
+x = np.array(x)
+
+fig, axes = plt.subplots()
+axes.set_xlabel('X-Label')
+axes.set_ylabel('Y-Label')
+axes.set_title('Title')
+axes.plot(x, x ** 2, label='X-Squared')
+axes.plot(x, x ** 3, label='X-Cubed')
+axes.legend()
+
+plt.show()
