@@ -144,3 +144,21 @@ axes[2].bar(n , n * 2 , align = 'center' , width = 0.5 , alpha = 0.5)
 axes[3].set_title('Fill_Between')
 axes[3].fill_between(x , x ** 2 , x ** 3 , color = 'green'  , alpha = 0.5)
 plt.show()
+
+
+
+
+
+
+
+
+
+
+
+
+
+#Draw a radar chart
+
+fig , axes = plt.subplots(1 , 4  , figsize = (10 , 5))
+ax = fig.add_axes([0.1 , 0.1 , 0.8 , 0.8] , polar = True)
+plt.show()
