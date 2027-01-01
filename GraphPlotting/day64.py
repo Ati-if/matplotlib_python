@@ -1,0 +1,1 @@
+print("You can do anything you set your mind to,You can be anything you want to be,If you just believe in yourself and have faith in your abilities.")
